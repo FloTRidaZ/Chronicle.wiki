@@ -1,0 +1,1 @@
+![EER - диаграмма](https://sun9-7.userapi.com/impg/hidTezljyUmvt_klLQ2Wa06Pvdsmi6zw04khuw/9H0n8ylMYNA.jpg?size=678x691&quality=96&proxy=1&sign=885c3e227d21149ad7a19e5ba490162f&type=album)
